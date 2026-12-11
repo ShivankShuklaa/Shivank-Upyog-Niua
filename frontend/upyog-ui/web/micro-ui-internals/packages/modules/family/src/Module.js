@@ -2,7 +2,7 @@ import React from "react";
 import { Loader } from "@nudmcdgnpm/digit-ui-react-components";
 import CitizenApp from "./index";
 import EmployeeApp from "./pages/employee";
-import FAMILYCard from "./components/FamilyCard";
+import FamilyCard from "./components/FamilyCard";
 import ProfileInbox from "./pages/employee/Inbox";
 import ApplicationDetails from "./pages/employee/ApplicationDetails";
 import SearchApp from "./pages/employee/SearchApp";
@@ -93,7 +93,7 @@ VehicleDetails,
 OtherDetails,
 PropertyDetails,
 EmployeeApp,
-FAMILYCard,
+FamilyCard,
 ProfileInbox,
 ApplicationDetails,
 ProfileSearchApp: SearchApp,

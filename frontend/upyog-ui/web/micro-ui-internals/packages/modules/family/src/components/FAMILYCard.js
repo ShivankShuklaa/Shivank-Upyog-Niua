@@ -11,7 +11,7 @@ import useInbox from "../hooks/useInbox";
  *
  * @returns {React.ReactElement|null} Employee module card or null if unauthorized.
  */
-const FAMILYCard = () => {
+const FamilyCard = () => {
   const { t } = useTranslation();
   const [total, setTotal] = useState("-");
   const tenantId = Digit.ULBService.getCurrentTenantId();
@@ -68,4 +68,4 @@ const FAMILYCard = () => {
   return <EmployeeModuleCard {...propsForModuleCard} />;
 };
 
-export default FAMILYCard;
+export default FamilyCard;
